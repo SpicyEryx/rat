@@ -1,11 +1,17 @@
 {
-  "name": "eryx-bot",
-  "version": "1.0.0",
-  "description": "ERYX BHAI Telegram Bot",
+  "name": "devil",
+  "version": "2.0.0",
+  "description": "ERYX BHAI ShadowKeep Protocol",
   "main": "server.js",
+  "engines": {
+    "node": "18.x"
+  },
   "scripts": {
     "start": "node server.js"
   },
+  "keywords": ["telegram", "bot", "remote", "control"],
+  "author": "@spicyeryx",
+  "license": "MIT",
   "dependencies": {
     "express": "^4.18.2",
     "ws": "^8.14.2",
